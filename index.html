@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PromptVault — Curated free AI tools and copy-ready prompts for coding, image editing, writing, and studying. Built with pure HTML & CSS.">
+  <title>PromptVault — AI Tools &amp; Prompt Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- 1. Sticky Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="PromptVault Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L3 7v10l9 5 9-5V7l-9-5z"/>
+            <path d="M12 22V12"/>
+            <path d="M21 7l-9 5-9-5"/>
+          </svg>
+        </span>
+        <span class="brand-text">Prompt<span>Vault</span></span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#tools">AI Tools</a>
+        <a href="#prompts">Prompt Library</a>
+        <a href="#tips">Quick Tips</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. Hero Section -->
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">
+          <span class="status-dot" aria-hidden="true"></span>
+          Curated Collection &bull; Zero Setup &bull; Pure HTML &amp; CSS
+        </p>
+        <h1 id="hero-title" class="hero-title">
+          AI Tools &amp; <span class="gradient-text">Prompt Library</span>
+        </h1>
+        <p class="hero-subtitle">
+          A handpicked directory of free AI tools and copy-ready prompts crafted for
+          coding, image editing, career growth, and smarter studying.
+        </p>
+        <div class="hero-actions">
+          <a href="#prompts" class="btn btn-primary">
+            Explore Prompt Library
+            <span aria-hidden="true">&darr;</span>
+          </a>
+          <a href="#tools" class="btn btn-secondary">
+            Browse AI Tools
+          </a>
+        </div>
+        <div class="hero-meta" aria-label="Collection highlights">
+          <span><strong>6</strong> Featured Tools</span>
+          <span class="meta-divider" aria-hidden="true">&bull;</span>
+          <span><strong>6</strong> Copy-Ready Prompts</span>
+          <span class="meta-divider" aria-hidden="true">&bull;</span>
+          <span><strong>100%</strong> No-JS Fast Load</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Featured AI Tools Grid -->
+    <section id="tools" class="section" aria-labelledby="tools-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Directory</p>
+          <h2 id="tools-heading" class="section-title">Featured AI Tools</h2>
+          <p class="section-subtitle">
+            Dependable free and freemium platforms covering everyday dev, creative, and study workflows.
+          </p>
+        </div>
+
+        <div class="tools-grid">
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-coding">Coding</span>
+              <span class="badge badge-freemium">Freemium</span>
+            </div>
+            <h3 class="card-title">GitHub Copilot</h3>
+            <p class="card-desc">AI pair programmer that autocompletes code, explains logic, and drafts tests directly in your editor.</p>
+            <div class="card-footer">
+              <a href="https://github.com/features/copilot" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-image">Image Gen</span>
+              <span class="badge badge-freemium">Freemium</span>
+            </div>
+            <h3 class="card-title">Leonardo.ai</h3>
+            <p class="card-desc">Generate crisp illustrations, product mockups, and concept art with fine style control.</p>
+            <div class="card-footer">
+              <a href="https://leonardo.ai" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-writing">Writing</span>
+              <span class="badge badge-freemium">Freemium</span>
+            </div>
+            <h3 class="card-title">Claude</h3>
+            <p class="card-desc">Thoughtful assistant for drafting clear prose, editing technical docs, and analyzing long text.</p>
+            <div class="card-footer">
+              <a href="https://claude.ai" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-study">Study</span>
+              <span class="badge badge-free">Free</span>
+            </div>
+            <h3 class="card-title">NotebookLM</h3>
+            <p class="card-desc">Turn PDFs, lecture notes, and articles into grounded study guides, summaries, and audio overviews.</p>
+            <div class="card-footer">
+              <a href="https://notebooklm.google.com" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-design">Design</span>
+              <span class="badge badge-freemium">Freemium</span>
+            </div>
+            <h3 class="card-title">Canva</h3>
+            <p class="card-desc">Browser-based design workspace with AI layout, resize, and background-removal tools.</p>
+            <div class="card-footer">
+              <a href="https://www.canva.com" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="card tool-card">
+            <div class="card-top">
+              <span class="pill pill-video">Video</span>
+              <span class="badge badge-freemium">Freemium</span>
+            </div>
+            <h3 class="card-title">Runway</h3>
+            <p class="card-desc">Create short generative video clips, storyboard scenes, and remove objects from footage.</p>
+            <div class="card-footer">
+              <a href="https://runwayml.com" class="tool-link" target="_blank" rel="noopener noreferrer">
+                Visit Tool <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Prompt Library Section -->
+    <section id="prompts" class="section section-alt" aria-labelledby="prompts-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Templates</p>
+          <h2 id="prompts-heading" class="section-title">Prompt Library</h2>
+          <p class="section-subtitle">
+            Click any card to expand its full prompt. Replace the highlighted <code class="inline-code">[PLACEHOLDERS]</code> with your own details and paste directly into your AI tool.
+          </p>
+        </div>
+
+        <div class="prompts-grid">
+          <!-- Prompt 1: Image Editing -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-editing">Image Editing</span>
+              <span class="prompt-id">#01</span>
+            </div>
+            <h3 class="card-title">Photorealistic Portrait &amp; Outfit Edit</h3>
+            <p class="card-desc">Swap wardrobe and setting while keeping facial identity, skin texture, and natural lighting intact.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Using the attached reference photo, edit the subject's outfit and environment while preserving 100% of their original facial features, skin tone, hair texture, expression, and pose.
+
+- Outfit: <span class="ph">[OUTFIT DESCRIPTION, e.g. tailored charcoal linen blazer over a crisp matte black crew-neck tee]</span>
+- Setting: <span class="ph">[BACKGROUND, e.g. softly blurred sunlit modern architectural terrace at golden hour]</span>
+- Lighting: Match natural rim light and soft ambient bounce on face, neck, and shoulders so the edit blends seamlessly.
+- Camera Style: Shot on 85mm f/1.8 lens, candid editorial portrait, authentic fabric creases, fine natural film grain, true-to-life shadows.
+
+Negative constraints: Do not alter facial geometry, smooth out natural skin pores, add extra jewelry, warp hands, or introduce glossy CGI reflections.</code></pre>
+              </div>
+            </details>
+          </article>
+
+          <!-- Prompt 2: Coding -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-coding">Coding</span>
+              <span class="prompt-id">#02</span>
+            </div>
+            <h3 class="card-title">Python Code Explainer &amp; Debugger</h3>
+            <p class="card-desc">Break down unfamiliar Python snippets, diagnose root-cause bugs, and deliver a clean PEP 8 fix.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Act as a senior Python engineer and patient mentor. Analyze the code below and respond using these exact sections:
+
+1. Plain-English Summary: Explain what the code intends to do in 2–3 sentences.
+2. Line-by-Line Walkthrough: Highlight non-obvious expressions, data structures, and control flow.
+3. Bug &amp; Edge-Case Audit: Identify the root cause of any error, silent bug, or edge case (empty inputs, None values, off-by-one loops).
+4. Fixed &amp; Refactored Code: Return a clean, PEP 8 compliant version with type hints and concise comments explaining each change.
+5. Complexity: State time and space complexity in Big-O notation.
+
+Error message (if any):
+<span class="ph">[PASTE TRACEBACK OR "None"]</span>
+
+Code:
+```python
+<span class="ph">[PASTE PYTHON CODE HERE]</span>
+```</code></pre>
+              </div>
+            </details>
+          </article>
+
+          <!-- Prompt 3: Study -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-study">Study</span>
+              <span class="prompt-id">#03</span>
+            </div>
+            <h3 class="card-title">Exam Study Summarizer</h3>
+            <p class="card-desc">Convert messy lecture notes or chapters into structured summaries, analogies, and active-recall quizzes.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Act as an expert tutor preparing a student for a <span class="ph">[SUBJECT / EXAM NAME]</span> exam. Distill the material below into a high-yield study guide with:
+
+1. Core Concept Map: 5–7 key takeaways as crisp bullet points.
+2. Key Terms Table: Two-column Markdown table with Term | Simple Definition &amp; Real-World Analogy.
+3. Common Exam Traps: 3 mistakes or misconceptions students frequently lose marks on.
+4. Active-Recall Practice: 5 short-answer questions (easy to challenging) with hidden/separated answers at the very bottom so I can test myself first.
+
+Keep explanations clear, accurate, and grounded strictly in the source material. Flag anything that seems missing or ambiguous.
+
+Study notes:
+<span class="ph">[PASTE CHAPTER TEXT OR LECTURE NOTES]</span></code></pre>
+              </div>
+            </details>
+          </article>
+
+          <!-- Prompt 4: Image Gen -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-image">Image Gen</span>
+              <span class="prompt-id">#04</span>
+            </div>
+            <h3 class="card-title">Futuristic Tech Workspace</h3>
+            <p class="card-desc">Generate an atmospheric dark-mode desk setup with glass reflections and cyan-violet ambient lighting.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Ultra-detailed architectural photograph of a sleek, futuristic minimalist developer workspace at night. A matte dark walnut and brushed aluminum desk holds a frameless ultrawide OLED monitor displaying crisp abstract telemetry graphs, a custom low-profile mechanical keyboard with subtle translucent keycaps, and a ceramic espresso cup. Floor-to-ceiling rain-streaked glass window overlooking a soft-bokeh cyberpunk city skyline. Subtle volumetric lighting blending electric cyan (#38bdf8) key glow and muted violet (#a78bfa) wall accent wash. Shot on 35mm f/2.0 lens, shallow depth of field, ultra-clean cable management, realistic reflections, moody editorial color grading, 8K photorealism. Aspect ratio: <span class="ph">[16:9 / 4:5 / 1:1]</span>.
+
+Avoid: cluttered wires, neon oversaturation, distorted monitor text, floating holograms, cartoonish rendering.</code></pre>
+              </div>
+            </details>
+          </article>
+
+          <!-- Prompt 5: Resume/Career -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-career">Resume/Career</span>
+              <span class="prompt-id">#05</span>
+            </div>
+            <h3 class="card-title">ATS Resume Bullet Rewriter</h3>
+            <p class="card-desc">Upgrade passive job duties into sharp, metric-driven bullet points aligned with a target role.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Act as a technical recruiter and resume strategist. Rewrite my resume bullets for a <span class="ph">[TARGET ROLE]</span> position so they pass ATS screening and impress hiring managers.
+
+Rules:
+- Start every bullet with a strong action verb (no "Responsible for" or "Helped with").
+- Follow the Action + Context + Measurable Outcome structure.
+- Naturally weave in high-priority keywords from the job description.
+- Never fabricate metrics: where a number is missing, insert a bracketed placeholder like [X%] or [$Y] for me to verify.
+- Keep each bullet under 26 words.
+
+Output: A before-and-after list plus 3 missing skills/keywords I should consider highlighting if accurate.
+
+Job description snippet:
+<span class="ph">[PASTE KEY REQUIREMENTS]</span>
+
+Current bullets:
+<span class="ph">[PASTE EXISTING BULLETS]</span></code></pre>
+              </div>
+            </details>
+          </article>
+
+          <!-- Prompt 6: Writing -->
+          <article class="card prompt-card">
+            <div class="card-top">
+              <span class="pill pill-writing">Writing</span>
+              <span class="prompt-id">#06</span>
+            </div>
+            <h3 class="card-title">Concise Email &amp; Tone Polisher</h3>
+            <p class="card-desc">Transform rough bullet notes into a clear, polite, action-oriented email ready to send in seconds.</p>
+            <details class="prompt-details">
+              <summary class="prompt-summary">
+                <span class="summary-label summary-closed">View Full Prompt</span>
+                <span class="summary-label summary-open">Hide Prompt</span>
+                <span class="summary-chevron" aria-hidden="true"></span>
+              </summary>
+              <div class="code-frame">
+                <div class="code-bar">
+                  <span class="code-lang">prompt &bull; text</span>
+                  <span class="code-hint">Select &amp; copy</span>
+                </div>
+                <pre><code>Rewrite the rough notes below into a clear, send-ready email for <span class="ph">[AUDIENCE, e.g. engineering manager / client / professor]</span>.
+
+Parameters:
+- Tone: <span class="ph">[e.g. concise, warm, and confident]</span>
+- Length: Under 120 words.
+- Structure: Clear subject line, brief context, explicit ask/next step with a deadline placeholder, and clean sign-off.
+- Avoid filler phrases like "I hope this email finds you well" or "Just circling back."
+
+Deliver two versions: (A) Direct &amp; crisp, and (B) Slightly warmer &amp; collaborative.
+
+Rough notes:
+<span class="ph">[PASTE ROUGH DRAFT OR BULLET POINTS]</span></code></pre>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Quick Tips Section -->
+    <section id="tips" class="section" aria-labelledby="tips-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-kicker">Best Practices</p>
+          <h2 id="tips-heading" class="section-title">Quick Prompting Tips</h2>
+          <p class="section-subtitle">
+            Three habits that immediately turn vague guesses into consistent, usable outputs.
+          </p>
+        </div>
+
+        <div class="tips-grid">
+          <article class="card tip-card">
+            <div class="tip-header">
+              <span class="tip-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <line x1="12" y1="2" x2="12" y2="5"/>
+                  <line x1="12" y1="19" x2="12" y2="22"/>
+                  <line x1="2" y1="12" x2="5" y2="12"/>
+                  <line x1="19" y1="12" x2="22" y2="12"/>
+                </svg>
+              </span>
+              <span class="tip-num">01</span>
+            </div>
+            <h3 class="card-title">Be Specific</h3>
+            <p class="card-desc">
+              Name your subject, audience, constraints, and what to avoid. Replacing "make it better" with concrete goals eliminates generic fluff.
+            </p>
+          </article>
+
+          <article class="card tip-card">
+            <div class="tip-header">
+              <span class="tip-icon tip-icon-violet" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </span>
+              <span class="tip-num">02</span>
+            </div>
+            <h3 class="card-title">Set a Role</h3>
+            <p class="card-desc">
+              Assign a clear perspective—such as senior code reviewer, patient exam tutor, or strict editor—to anchor depth, vocabulary, and judgment.
+            </p>
+          </article>
+
+          <article class="card tip-card">
+            <div class="tip-header">
+              <span class="tip-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <line x1="3" y1="10" x2="21" y2="10"/>
+                  <line x1="9" y1="10" x2="9" y2="20"/>
+                </svg>
+              </span>
+              <span class="tip-num">03</span>
+            </div>
+            <h3 class="card-title">Define Output Format</h3>
+            <p class="card-desc">
+              Ask explicitly for Markdown tables, numbered steps, JSON schemas, or word-count caps so answers are ready to scan and reuse immediately.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Minimal Centered Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Built with pure HTML &amp; CSS &bull; PromptVault</p>
+    </div>
+  </footer>
+</body>
+</html>
